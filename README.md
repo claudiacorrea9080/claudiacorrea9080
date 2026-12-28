@@ -22,4 +22,4 @@ Aplicación web *end-to-end* para optimizar inventario, predecir demanda a 14 d�
 ---
 
 ### 📫 Contacto
-* **LinkedIn:** [linkedin.com/in/tu-usuario](https://www.linkedin.com/) *(reemplaza con tu link real)*
+* **LinkedIn:** https://www.linkedin.com/in/claudia-correa-sanchez/
